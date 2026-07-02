@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://erfurt.softwareentwickler.app/sitemap.xml
